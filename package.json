@@ -1,0 +1,30 @@
+{
+  "name": "fireship-react-supabase",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/caldavidlee/Fireship-React-Supabase.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/caldavidlee/Fireship-React-Supabase/issues"
+  },
+  "homepage": "https://github.com/caldavidlee/Fireship-React-Supabase#readme",
+  "dependencies": {
+    "@supabase/auth-ui-react": "^0.4.7",
+    "@supabase/supabase-js": "^2.78.0",
+    "dotenv": "^17.2.3",
+    "npx": "^10.2.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.5"
+  }
+}
